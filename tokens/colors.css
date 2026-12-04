@@ -1,0 +1,65 @@
+/* Pills2U brand tokens — values match pills2u.co.uk (checked 3 December 2026) */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+:root {
+  /* Core */
+  --p2u-primary: #04abd4;      /* buttons, links */
+  --p2u-teal: #0cd4d4;         /* accents, hover */
+  --p2u-navy: #254762;         /* all text, footer */
+
+  /* Backgrounds */
+  --p2u-bg-light: #f3f9fb;
+  --p2u-bg-tint: #f9f9ff;
+  --p2u-white: #ffffff;
+
+  /* Supporting text */
+  --p2u-text-muted: #7f8dbb;
+  --p2u-text-pale: #bdc5de;
+
+  /* Accents */
+  --p2u-green: #53ceb8;        /* success, in stock */
+  --p2u-orange: #ff9a61;       /* offers, use sparingly */
+  --p2u-pink: #fd95d6;         /* warnings, remove */
+
+  /* Logo only */
+  --p2u-logo-aqua: #5ce1e6;
+  --p2u-icon-teal: #0ad5d3;
+  --p2u-icon-blue: #17a8d1;
+
+  /* Type and shape */
+  --p2u-font: "Nunito", Arial, sans-serif;
+  --p2u-radius-card: 16px;
+  --p2u-radius-pill: 999px;
+}
+
+body {
+  font-family: var(--p2u-font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--p2u-navy);
+}
+
+.p2u-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: var(--p2u-radius-pill);
+  background: var(--p2u-primary);
+  color: var(--p2u-white);
+  font-family: var(--p2u-font);
+  font-weight: 600;
+  text-decoration: none;
+}
+.p2u-btn:hover { background: var(--p2u-teal); }
+
+.p2u-btn--secondary {
+  background: var(--p2u-white);
+  color: var(--p2u-primary);
+  border: 2px solid var(--p2u-primary);
+}
+
+.p2u-card {
+  background: var(--p2u-bg-light);
+  border: 1px solid #e2e5ea;
+  border-radius: var(--p2u-radius-card);
+  padding: 24px;
+}
